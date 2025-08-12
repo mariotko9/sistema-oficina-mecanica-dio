@@ -32,7 +32,7 @@ Este projeto representa o *modelo conceitual* de um sistema de controle de orden
 ## 🖼️ Esquema Conceitual
 
 O diagrama está disponível em:  
-📁 `./esquema/oficina_esquema.drawio.png`
+📁 `oficina_esquema.drawio.png`
 
 > Criado no [draw.io](https://app.diagrams.net) com base nos dados coletados.
 
